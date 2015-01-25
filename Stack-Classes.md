@@ -1,3 +1,5 @@
+The purpose of this page is to outline the traits, interfaces, abstracts, and classes at play.  This document briefly outlines these objects.  For a better view - compile the API documentation with API doc or reference the source code.  It is clearly written, clearly documented, and lean.
+
 # Traits
 Task  | Purpose
 ------------- | -------------
