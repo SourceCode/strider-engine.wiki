@@ -3,8 +3,8 @@ We will be bringing this app to Composer and other loaders once code is stable.
 In the meantime if you are ready to use Strider do the following:
 
 Requirements:
-* PHP 5.4
-* Node JS
+- PHP 5.4
+- Node JS
 
 1. Run: install.sh - This will install all of the Node JS, Bower, and Grunt Packages
 1. Run: composer install
